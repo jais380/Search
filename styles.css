@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.links {
+    text-align: right;
+    padding: 20px;
+}
+
+.links a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.advanced-container {
+    margin: 40px;
+}
+
+.advanced-container h1 {
+    color: #d93025;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.search-bar {
+    width: 500px;
+    height: 40px;
+    border-radius: 24px;
+    border: 1px solid #dfe1e5;
+    padding: 0 20px;
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    width: 200px;
+    font-size: 14px;
+}
+
+.advanced-input {
+    width: 500px;
+    height: 25px;
+    border: 1px solid #d9d9d9;
+    padding: 1px 8px;
+}
+
+.advanced-button {
+    background-color: #4d90fe;
+    color: white;
+    border: 1px solid #3079ed;
+    border-radius: 2px;
+    font-weight: bold;
+    padding: 8px 12px;
+    margin-left: 200px;
+    cursor: pointer;
+}
+
+.advanced-button:hover {
+    background-color: #357ae8;
+}
